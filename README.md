@@ -47,4 +47,10 @@ The real logs do not confirm the day-to-day dependence assumed by the Markov cha
 
 ## Authors
 
-Thao Thi-Thanh Le, Long Nguyen Bui, Dung Thanh Nguyen
+| Author | Part |
+|---|---|
+| Thao Thi-Thanh Le | Markov chain model |
+| Long Nguyen Bui | Monte Carlo simulation |
+| Dung Thanh Nguyen | Hypothesis testing |
+
+University of Information Technology, Vietnam National University, Ho Chi Minh City
