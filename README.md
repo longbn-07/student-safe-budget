@@ -1,6 +1,6 @@
 # Safe Living Budget and Emergency Fund for Students
 
-Code, data and paper for *Analyzing Students' Spending Behavior over Time to Determine a Safe Living Budget and an Emergency Fund* (University of Information Technology, VNU-HCM).
+Code and data for *Analyzing Students' Spending Behavior over Time to Determine a Safe Living Budget and an Emergency Fund* (University of Information Technology, VNU-HCM).
 
 We model daily spending with a three-state Markov chain and unexpected expenses with a Poisson process, then simulate 10,000 months to estimate how likely a budget is to run out.
 
@@ -24,7 +24,6 @@ Chạy khoảng 1 phút. Ô cuối so 20 giá trị chính với báo cáo và p
 |---|---|
 | `experiment.ipynb` | Data generation, hypothesis tests, Markov chain, Monte Carlo, check against the paper |
 | `real_logs.csv` | Real spending logs, September–November 2026 (the only input) |
-| `paper/` | LaTeX source, figures and PDF |
 
 ## Data
 
