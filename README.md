@@ -13,7 +13,7 @@ We model daily spending with a three-state Markov chain and unexpected expenses 
 
 ## Reproduce / Chạy lại
 
-**Google Colab:** mở `experiment.ipynb`, chọn **Runtime → Run all**.
+**Google Colab:** [mở `experiment.ipynb` trên Colab](https://colab.research.google.com/github/longbn-07/student-safe-budget/blob/main/experiment.ipynb), chọn **Runtime → Run all**. Notebook tự tải `real_logs.csv` từ repo này. Nếu repo đang để private, notebook sẽ hiện nút để chọn file đó từ máy.
 
 **Máy cá nhân:**
 
