@@ -36,6 +36,16 @@ Chạy khoảng 1 phút. Ô cuối so 20 giá trị chính với báo cáo và p
 
 The real logs do not confirm the day-to-day dependence assumed by the Markov chain, and only two large unexpected expenses appear in the calibration months, so the emergency fund is uncertain. See Section V-D and the conclusion of the paper.
 
+## Future Work
+
+1. **Collect at least 12 months of real logs from several students.** This would replace the simulated training data and show whether the results hold for more than one spending profile.
+2. **Test the Markov assumption again on more real data.** The two calibration months do not show day-to-day dependence. If a longer log agrees, a simpler model with independent days may be enough.
+3. **Improve the shock model.** Only two large expenses appear in the calibration months. More events would narrow the range of the emergency fund and allow separate types, such as health, vehicle and device repairs.
+4. **Check the cut-back after a shock on real data.** It is an assumption of the simulation, because the real logs contain too few shocks to test it.
+5. **Validate on more unseen months.** One month cannot test the 95th percentile. Several held-out months, including one with a shock, would give a stronger test.
+6. **Extend the budget model.** Possible additions are income from part-time jobs, savings carried over between months, price increases and different rent levels.
+7. **Build a small tool.** Students could enter their own logs and get a budget and an emergency fund with an uncertainty range.
+
 ## Authors
 
 Thao Thi-Thanh Le, Long Nguyen Bui, Dung Thanh Nguyen
