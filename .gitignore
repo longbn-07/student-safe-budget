@@ -1,0 +1,12 @@
+daily_spending_full.csv
+train_replicates.csv
+/figs/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.aux
+*.log
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
